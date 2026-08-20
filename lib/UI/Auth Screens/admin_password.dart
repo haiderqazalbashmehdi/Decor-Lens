@@ -70,7 +70,7 @@ class _AdminPasswordState extends State<AdminPassword> {
                       style: GoogleFonts.merriweather(
                         fontWeight: FontWeight.w800,
                         color: black,
-                        fontSize: screenHeight * 0.035,
+                        fontSize: screenHeight * 0.036,
                       ),
                     ),
                     SizedBox(height: screenHeight * 0.01),
